@@ -1,1 +1,0 @@
-Quiero eliminar esta página 
